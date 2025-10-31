@@ -1,0 +1,23 @@
+/* Custom styles */
+body {
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Style for the hero background image */
+.hero-bg {
+    background-image: url('https://placehold.co/1600x900/c0392b/333?text=Sizzling+Korean+BBQ');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Simple fade-in animation for page load */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+body {
+    animation: fadeIn 0.8s ease-out;
+}
+
